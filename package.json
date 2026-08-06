@@ -1,1 +1,11 @@
-{"name": "express-cors", "scripts": {"build": "npm install", "test:cors": "node --test test.js"}, "dependencies": {"express": "^4.18.2"}}
+{
+  "name": "express-cors",
+  "scripts": {
+    "build": "npm install",
+    "test:cors": "node --test test.js",
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
